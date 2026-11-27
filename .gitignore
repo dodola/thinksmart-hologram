@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+testkey*
+*.pem
+*.key
+*.jks
+*.keystore
+*.blend1
+work/android/project/build/
