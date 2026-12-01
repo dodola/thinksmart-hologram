@@ -4,7 +4,11 @@
 
 ![混元角色原版与面部修订、左右视角及展舱全身图](outputs/hunyuan-face-v2/review.jpg)
 
-## 当前版本
+## 折光舱 Filament 2.8.0
+
+[Android 原生项目与构建说明](work/prism-filament/README.md) 包含白色展箱、内置 VRM、MediaPipe 人脸跟踪、长按唤出的暖橙菜单和本地音乐跟拍舞蹈。菜单与舞蹈已在 800 × 1280 的 ThinkView Smart 上验证。
+
+## 初版原型
 
 | 内容 | 文件 |
 | --- | --- |
